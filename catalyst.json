@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["asset_api"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

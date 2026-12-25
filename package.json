@@ -1,0 +1,20 @@
+{
+  "name": "catalyst-asset-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Asset tracker for a small team on Catalyst by Zoho",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "npm ci && npm ci --prefix functions/asset_api",
+    "key": "node dev/key.js",
+    "dev": "node dev/server.js",
+    "race": "node dev/race.js",
+    "test": "node --test --test-timeout=30000"
+  },
+  "devDependencies": {
+    "jsqr": "1.4.0"
+  }
+}

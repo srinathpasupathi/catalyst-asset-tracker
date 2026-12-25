@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Assets</title>
+<style>/*style*/</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Assets</h1>
+  <p id="who" class="row" hidden><span id="name"></span> <button id="forget" type="button" class="plain">Forget my key</button></p>
+</header>
+<main>
+  <p id="notice" role="status"></p>
+  <form id="key-form" hidden>
+    <label>Your access key
+      <input name="key" type="password" autocomplete="off" required>
+    </label>
+    <label class="check"><input name="remember" type="checkbox"> Keep it on this device, so that scanned labels open at once</label>
+    <p class="small">You get the key from whoever runs this page. Without the tick it stays in this browser tab until you close it.</p>
+    <button>Open</button>
+  </form>
+
+  <div id="app" hidden>
+    <section id="overdue" class="panel" aria-labelledby="overdue-title" hidden>
+      <h2 id="overdue-title"></h2>
+      <ul id="overdue-list" class="list"></ul>
+    </section>
+    <div class="tools">
+      <label>Search <input id="search" type="search" autocomplete="off"></label>
+      <label>Show <select id="filter">
+        <option value="current">All but retired</option><option value="mine">Mine</option><option value="in">Available</option><option value="out">Checked out</option><option value="retired">Retired</option>
+      </select></label>
+    </div>
+    <p id="count" class="small"></p>
+    <ul id="assets" class="list"></ul>
+    <section id="keeper" hidden>
+      <h2>For keepers</h2>
+      <div class="row">
+        <button id="new" type="button">Add an asset</button> <button id="print" type="button" class="plain">Print labels for this list</button>
+        <button id="csv-assets" type="button" class="plain">CSV of all assets</button> <button id="csv-history" type="button" class="plain">CSV of the history</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<dialog id="dialog" aria-labelledby="heading">
+  <h2 id="heading"></h2>
+  <p id="problem" class="bad" role="alert"></p>
+  <div id="detail"></div>
+  <p class="row"><button id="close" type="button" class="plain">Close</button></p>
+</dialog>
+<div id="labels"></div>
+<script>/*script*/</script>
+</body>
+</html>

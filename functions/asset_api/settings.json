@@ -1,0 +1,6 @@
+{
+  "name": "Example Team",
+  "zone": "Europe/London",
+  "maxLoanDays": 30,
+  "types": ["Laptop", "Camera", "Key", "Other"]
+}
